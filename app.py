@@ -1,1 +1,1 @@
-#GRC Triage
+#GRC triage
